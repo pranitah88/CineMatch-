@@ -9,36 +9,6 @@
 
 The application is a multi-page web application built with **Vite**, featuring a secure Node.js backend proxy for the OMDb poster API.
 
----
-
-## Table of Contents
-
-1. [Project Objectives](#project-objectives)
-2. [Key Features](#key-features)
-3. [Technologies Used](#technologies-used)
-4. [Dataset Architecture & Preprocessing](#dataset-architecture--preprocessing)
-5. [Machine Learning Algorithms](#machine-learning-algorithms)
-   - [K-Nearest Neighbors (KNN) with Cosine Metric](#1-k-nearest-neighbors-knn-with-cosine-metric)
-   - [K-Means Clustering (k=10)](#2-k-means-clustering-k10)
-   - [Discovered Cluster Archetypes](#3-discovered-cluster-archetypes)
-6. [How the Recommendation Engine Works](#how-the-recommendation-engine-works)
-7. [System Architecture & Folder Structure](#system-architecture--folder-structure)
-8. [Installation & Setup](#installation--setup)
-   - [Prerequisites](#prerequisites)
-   - [Environment Configuration (OMDb API Key)](#environment-configuration-omdb-api-key)
-   - [Running the Application](#running-the-application)
-   - [Optional: Export & Evaluation Scripts](#optional-export--evaluation-scripts)
-9. [Empirical Model Evaluation & Benchmarks](#empirical-model-evaluation--benchmarks)
-   - [Methodology & Verification](#evaluation-methodology)
-   - [KNN vs. K-Means Retrieval Benchmarks](#recommendation-retrieval-performance-1000-queries)
-   - [Clustering Geometric Validation](#k-means-clustering-geometry)
-   - [Note on Classification Accuracy](#methodological-note-on-accuracy)
-10. [Application Screenshots](#application-screenshots)
-11. [Limitations & Future Scope](#limitations--future-scope)
-12. [Credits & References](#credits--references)
-13. [License](#license)
-
----
 
 ## Project Objectives
 
