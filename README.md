@@ -342,25 +342,6 @@ Evaluated at the primary relevance threshold ($\tau = 0.60$, average 1,332 relev
 > Reporting a fabricated "95% accuracy" for unsupervised recommendation is methodologically invalid. CineMatch instead adheres to rigorous Information Retrieval standards (**Precision@K**, **Recall@K**, **F1@K**, and **Silhouette Score**).
 
 ---
-
-## Application Screenshots
-
-| Page | Preview | Description |
-| :--- | :---: | :--- |
-| **Discover & Recommender** (`/index.html`) | ![Discover View](public/og-image.png) | Interactive recommendation interface featuring search autocomplete, cluster filters, and hybrid poster cards. |
-| **Catalog Browser** (`/explore.html`) | *[Screenshot Placeholder]* | Filterable grid browsing all 9,742 movies by genre, cluster archetype, and title. |
-| **Cluster Insights** (`/insights.html`) | *[Screenshot Placeholder]* | Visual inspection of the 10 thematic archetypes, cluster centroids, and geometry. |
-| **Model Evaluation** (`/evaluation.html`) | *[Screenshot Placeholder]* | Empirical performance dashboard detailing Precision@K, Recall@K, and Silhouette metrics. |
-
----
-
-## Limitations & Future Scope
-
-### Current Limitations
-- **Feature Sparsity**: The model currently operates exclusively on 19 categorical genre dimensions. Sub-genre nuances, cast members, directors, plot themes, and user review sentiment are not captured in the current feature vector.
-- **Zero-Genre Handling**: 34 catalog entries lack genre metadata in MovieLens; these rely on fallback handling rather than feature-space cosine similarity.
-- **No Personalized Collaborative Filtering**: Because CineMatch is strictly content-based, recommendations do not adapt to individual user rating histories or collaborative community trends.
-
 ### Future Scope
 - **Hybrid Recommendation**: Incorporate TF-IDF or transformer-based text embeddings (e.g., `all-MiniLM-L6-v2`) on movie plot overviews.
 - **Multi-Modal Feature Enrichment**: Integrate director, actor, and release decade one-hot encodings into the feature matrix.
