@@ -368,16 +368,3 @@ Evaluated at the primary relevance threshold ($\tau = 0.60$, average 1,332 relev
 - **Vector Database Migration**: Transition large-scale catalogs (MovieLens 25M / 32M) to specialized approximate nearest neighbor vector indexes like **FAISS** or **HNSWLib**.
 
 ---
-
-## Credits & References
-
-1. **Dataset**: F. Maxwell Harper and Joseph A. Konstan. 2015. *The MovieLens Datasets: History and Context.* ACM Transactions on Interactive Intelligent Systems (TiiS) 5, 4, Article 19 (December 2015). [GroupLens Research](https://grouplens.org/datasets/movielens/).
-2. **Machine Learning**: Pedregosa et al., *Scikit-learn: Machine Learning in Python*, JMLR 12, pp. 2825-2830, 2011.
-3. **Poster Data**: [OMDb API](https://www.omdbapi.com/) by Brian Fritz, and [The Movie Database (TMDB)](https://www.themoviedb.org/).
-4. **Build Tooling**: [Vite](https://vitejs.dev/) by Evan You and the Vite team.
-
----
-
-## License
-
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
